@@ -1,0 +1,1407 @@
+[
+  {
+    "id": "paper-14",
+    "year": 2026,
+    "order": 1,
+    "title": "Environmental limits of UAV multispectral machine learning in river water quality assessment across contrasting geomorphological settings",
+    "authors": [
+      {
+        "name": "Istika Nita",
+        "label": "Nita, I.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Ahmad Affandi",
+        "label": "Affandi, A.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Aditya Nugraha Putra",
+        "label": "Putra, A.N.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Reni Ustiatik",
+        "label": "Ustiatik, R.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Elvin Savitri",
+        "label": "Savitri, E.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yosi Andhika",
+        "label": "Andhika, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Syamsu Ridzal Indra Hadi",
+        "label": "Hadi, S.R.I.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Luqman Sholahudin Ridwan",
+        "label": "Sholahudin Ridwan, L.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Biagio Sileo",
+        "label": "Sileo, B.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Sugeng Prijono",
+        "label": "Prijono, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Didik Suprayogo",
+        "label": "Suprayogo, D.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Kurniawan Sigit Wicaksono",
+        "label": "Wicaksono, K.S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Anyun Cheng",
+        "label": "Cheng, A.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Weijun Luo",
+        "label": "Luo, W.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      }
+    ],
+    "journal": "European Journal of Remote Sensing",
+    "volume": "59",
+    "issue": "1",
+    "locator": "2769736",
+    "doi": "10.1080/22797254.2026.2769736",
+    "url": "https://doi.org/10.1080/22797254.2026.2769736",
+    "online_year": 2026
+  },
+  {
+    "id": "paper-30",
+    "year": 2026,
+    "order": 2,
+    "title": "Abiotic Methane Production Driven by Hydrogen Peroxide Generated during Anoxic–Oxic Transitions in Coastal Sediments",
+    "authors": [
+      {
+        "name": "Fei Ye",
+        "label": "Ye, F.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shunwen Cai",
+        "label": "Cai, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Qianying Zhu",
+        "label": "Zhu, Q.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shiyi Peng",
+        "label": "Peng, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jiapeng Wu",
+        "label": "Wu, J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Huub J. M. Op den Camp",
+        "label": "Op den Camp, H.J.M.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Xiaomei Shen",
+        "label": "Shen, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yu Wang",
+        "label": "Wang, Y.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Environmental Science & Technology",
+    "volume": "",
+    "issue": "",
+    "locator": "",
+    "doi": "10.1021/acs.est.6c09773",
+    "url": "https://doi.org/10.1021/acs.est.6c09773",
+    "publication_note": "Advance online publication",
+    "online_year": 2026
+  },
+  {
+    "id": "paper-13",
+    "year": 2026,
+    "order": 3,
+    "title": "Unraveling dissolved inorganic nitrogen dynamics in a sandy beach: The role of tidal forces and aquifer heterogeneity",
+    "authors": [
+      {
+        "name": "Cheng Xing",
+        "label": "Xing, C.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yan Zhang",
+        "label": "Zhang, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hongkai Qi",
+        "label": "Qi, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Ding He",
+        "label": "He, D.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      }
+    ],
+    "journal": "Journal of Hydrology",
+    "volume": "675",
+    "issue": "",
+    "locator": "135591",
+    "doi": "10.1016/j.jhydrol.2026.135591",
+    "url": "https://doi.org/10.1016/j.jhydrol.2026.135591"
+  },
+  {
+    "id": "paper-12",
+    "year": 2026,
+    "order": 4,
+    "title": "Microplastic transport regulated by land use, point source and tidal forces in a coastal river-estuary system",
+    "authors": [
+      {
+        "name": "Xinke Li",
+        "label": "Li, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Huan Wang",
+        "label": "Wang, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Huanglin Luo",
+        "label": "Luo, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Cheng Xing",
+        "label": "Xing, C.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yan Zhang",
+        "label": "Zhang, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      }
+    ],
+    "journal": "Journal of Hazardous Materials",
+    "volume": "514",
+    "issue": "",
+    "locator": "142918",
+    "doi": "10.1016/j.jhazmat.2026.142918",
+    "url": "https://doi.org/10.1016/j.jhazmat.2026.142918"
+  },
+  {
+    "id": "paper-19",
+    "year": 2026,
+    "order": 5,
+    "title": "Research progress on groundwater circulation and environmental processes in hilly coastal zones",
+    "authors": [
+      {
+        "name": "Yasong Li",
+        "label": "Li, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Qichen Hao",
+        "label": "Hao, Q.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chunlei Liu",
+        "label": "Liu, C.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shengwei Cao",
+        "label": "Cao, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yuewen Zhao",
+        "label": "Zhao, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Kai Xiao",
+        "label": "Xiao, K.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Chong Sheng",
+        "label": "Sheng, C.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lei Wang",
+        "label": "Wang, L.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Hydrogeology & Engineering Geology",
+    "volume": "53",
+    "issue": "5",
+    "locator": "1–15",
+    "doi": "10.16030/j.heg.202512054",
+    "url": "https://doi.org/10.16030/j.heg.202512054",
+    "title_original": "丘陵海岸带地下水循环与环境过程研究进展",
+    "publication_note": "Review · In Chinese",
+    "online_year": 2026
+  },
+  {
+    "id": "paper-15",
+    "year": 2026,
+    "order": 6,
+    "title": "Landform controls on surface-water quality and dominant pollution pressures in Southern Malang Plateau, Indonesia",
+    "authors": [
+      {
+        "name": "Istika Nita",
+        "label": "Nita, I.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Aditya Nugraha Putra",
+        "label": "Putra, A.N.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Muhammad Faturrahman",
+        "label": "Faturrahman, M.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Chairul Umam",
+        "label": "Umam, C.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Lintang Surya",
+        "label": "Surya, L.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Novandi Rizky Prasetya",
+        "label": "Prasetya, N.R.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Reni Ustiatik",
+        "label": "Ustiatik, R.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yosi Andhika",
+        "label": "Andhika, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Sugeng Prijono",
+        "label": "Prijono, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Didik Suprayogo",
+        "label": "Suprayogo, D.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Kurniawan Sigit Wicaksono",
+        "label": "Wicaksono, K.S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Silvia Kohnová",
+        "label": "Kohnová, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Kamila Hlavčová",
+        "label": "Hlavčová, K.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Weijun Luo",
+        "label": "Luo, W.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      }
+    ],
+    "journal": "Hydrological Sciences Journal",
+    "volume": "71",
+    "issue": "10",
+    "locator": "2080-2098",
+    "doi": "10.1080/02626667.2026.2671906",
+    "url": "https://doi.org/10.1080/02626667.2026.2671906",
+    "online_year": 2026
+  },
+  {
+    "id": "paper-17",
+    "year": 2026,
+    "order": 7,
+    "title": "Controls on alkalinity biogeochemistry in a coastal aquifer-aquitard system",
+    "authors": [
+      {
+        "name": "Shengchao Yu",
+        "label": "Yu, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jiu Jimmy Jiao",
+        "label": "Jiao, J.J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hailong Li",
+        "label": "Li, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Xuejing Wang",
+        "label": "Wang, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Wei Wang",
+        "label": "Wang, W.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Manhua Luo",
+        "label": "Luo, M.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jinchao Zuo",
+        "label": "Zuo, J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Wenzhao Liang",
+        "label": "Liang, W.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meiqing Lu",
+        "label": "Lu, M.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Marine Pollution Bulletin",
+    "volume": "227",
+    "issue": "",
+    "locator": "119464",
+    "doi": "10.1016/j.marpolbul.2026.119464",
+    "url": "https://doi.org/10.1016/j.marpolbul.2026.119464"
+  },
+  {
+    "id": "paper-16",
+    "year": 2026,
+    "order": 8,
+    "title": "Controls of land use and surface processes on the variability in nutrient speciation in a heterogeneous watershed",
+    "authors": [
+      {
+        "name": "Ying Zhang",
+        "label": "Zhang, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jianping Gan",
+        "label": "Gan, J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      }
+    ],
+    "journal": "CATENA",
+    "volume": "267",
+    "issue": "",
+    "locator": "110007",
+    "doi": "10.1016/j.catena.2026.110007",
+    "url": "https://doi.org/10.1016/j.catena.2026.110007"
+  },
+  {
+    "id": "paper-02",
+    "year": 2026,
+    "order": 9,
+    "title": "Nitrogen cycle in the riverine hyporheic zone: A systematic review from processes to environmental function",
+    "authors": [
+      {
+        "name": "Junyi Zhuang",
+        "label": "Zhuang, J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Ruixue Jiang",
+        "label": "Jiang, R.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      }
+    ],
+    "journal": "Water Research",
+    "volume": "295",
+    "issue": "",
+    "locator": "125565",
+    "doi": "10.1016/j.watres.2026.125565",
+    "url": "https://doi.org/10.1016/j.watres.2026.125565"
+  },
+  {
+    "id": "paper-01",
+    "year": 2026,
+    "order": 11,
+    "title": "Geological regulation of nitrous oxide emission risks in rivers globally",
+    "authors": [
+      {
+        "name": "Hongkai Qi",
+        "label": "Qi, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      },
+      {
+        "name": "Haoran Wang",
+        "label": "Wang, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yu Pang",
+        "label": "Pang, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Junyu Li",
+        "label": "Li, J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiao Ma",
+        "label": "Ma, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Longjun Wu",
+        "label": "Wu, L.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Ding He",
+        "label": "He, D.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jianping Gan",
+        "label": "Gan, J.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Communications Earth & Environment",
+    "volume": "7",
+    "issue": "1",
+    "locator": "219",
+    "doi": "10.1038/s43247-026-03250-3",
+    "url": "https://doi.org/10.1038/s43247-026-03250-3",
+    "online_year": 2026
+  },
+  {
+    "id": "paper-03",
+    "year": 2026,
+    "order": 12,
+    "title": "Abundance, composition, and environmental implications of iron minerals in highly permeable sandy beaches",
+    "authors": [
+      {
+        "name": "Yan Zhang",
+        "label": "Zhang, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Cheng Xing",
+        "label": "Xing, C.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Liuqian Yu",
+        "label": "Yu, L.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Tian Fu",
+        "label": "Fu, T.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shuoyu Zhang",
+        "label": "Zhang, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      }
+    ],
+    "journal": "Chemical Geology",
+    "volume": "702",
+    "issue": "",
+    "locator": "123225",
+    "doi": "10.1016/j.chemgeo.2025.123225",
+    "url": "https://doi.org/10.1016/j.chemgeo.2025.123225"
+  },
+  {
+    "id": "paper-20",
+    "year": 2025,
+    "order": 14,
+    "title": "Distinguishing the impact of river discharge and submarine groundwater discharge on phytoplankton community in coastal water",
+    "authors": [
+      {
+        "name": "Wenzhao Liang",
+        "label": "Liang, W.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xin Luo",
+        "label": "Luo, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meiqing Lu",
+        "label": "Lu, M.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yurong Song",
+        "label": "Song, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Zhao Liang Chen",
+        "label": "Chen, Z.L.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Ding He",
+        "label": "He, D.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jiu Jimmy Jiao",
+        "label": "Jiao, J.J.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Water Research",
+    "volume": "287",
+    "issue": "",
+    "locator": "124355",
+    "doi": "10.1016/j.watres.2025.124355",
+    "url": "https://doi.org/10.1016/j.watres.2025.124355"
+  },
+  {
+    "id": "paper-21",
+    "year": 2025,
+    "order": 15,
+    "title": "Groundwater carbon biogeochemistry of coastal confined aquifers and its implications after discharge",
+    "authors": [
+      {
+        "name": "Jingjing Su",
+        "label": "Su, J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Yueqing Xie",
+        "label": "Xie, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xulong Gong",
+        "label": "Gong, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Tianyu Chen",
+        "label": "Chen, T.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yan Zhang",
+        "label": "Zhang, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Dongmei Han",
+        "label": "Han, D.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jichun Wu",
+        "label": "Wu, J.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Journal of Hydrology",
+    "volume": "655",
+    "issue": "",
+    "locator": "132970",
+    "doi": "10.1016/j.jhydrol.2025.132970",
+    "url": "https://doi.org/10.1016/j.jhydrol.2025.132970"
+  },
+  {
+    "id": "paper-07",
+    "year": 2025,
+    "order": 16,
+    "title": "Microplastic pollution in Pearl River networks: Characteristic, potential sources, and migration pathways",
+    "authors": [
+      {
+        "name": "Huan Wang",
+        "label": "Wang, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Tingting Zhu",
+        "label": "Zhu, T.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jun Wang",
+        "label": "Wang, J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      }
+    ],
+    "journal": "Water Research",
+    "volume": "276",
+    "issue": "",
+    "locator": "123261",
+    "doi": "10.1016/j.watres.2025.123261",
+    "url": "https://doi.org/10.1016/j.watres.2025.123261"
+  },
+  {
+    "id": "paper-05",
+    "year": 2025,
+    "order": 17,
+    "title": "Carbonate weathering enhances nitrogen assimilatory uptake in rivers globally",
+    "authors": [
+      {
+        "name": "Hongkai Qi",
+        "label": "Qi, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      },
+      {
+        "name": "Haoran Wang",
+        "label": "Wang, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xingxing Kuang",
+        "label": "Kuang, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Aditya Nugraha Putra",
+        "label": "Putra, A.N.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jiu Jimmy Jiao",
+        "label": "Jiao, J.J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jianping Gan",
+        "label": "Gan, J.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Nature Geoscience",
+    "volume": "18",
+    "issue": "5",
+    "locator": "402-409",
+    "doi": "10.1038/s41561-025-01680-w",
+    "url": "https://doi.org/10.1038/s41561-025-01680-w",
+    "online_year": 2025
+  },
+  {
+    "id": "paper-04",
+    "year": 2025,
+    "order": 18,
+    "title": "Seasonality of Radium Isotopes in an Intertidal Aquifer",
+    "authors": [
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      },
+      {
+        "name": "Rong Mao",
+        "label": "Mao, R.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Shengchao Yu",
+        "label": "Yu, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jiu Jimmy Jiao",
+        "label": "Jiao, J.J.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Journal of Geophysical Research: Oceans",
+    "volume": "130",
+    "issue": "4",
+    "locator": "e2024JC022059",
+    "doi": "10.1029/2024JC022059",
+    "url": "https://doi.org/10.1029/2024JC022059",
+    "online_year": 2025
+  },
+  {
+    "id": "paper-22",
+    "year": 2025,
+    "order": 19,
+    "title": "Breaking the Technical Barrier for High Spatial Resolution Monitoring: A Novel Approach to Multi-Level Groundwater Monitoring System Development",
+    "authors": [
+      {
+        "name": "Wenzhao Liang",
+        "label": "Liang, W.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jiu Jimmy Jiao",
+        "label": "Jiao, J.J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Shengchao Yu",
+        "label": "Yu, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Kin Bong Eddie Ho",
+        "label": "Ho, K.B.E.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xin Luo",
+        "label": "Luo, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "John A. Cherry",
+        "label": "Cherry, J.A.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "ACS ES&T Water",
+    "volume": "5",
+    "issue": "5",
+    "locator": "2343-2351",
+    "doi": "10.1021/acsestwater.4c01227",
+    "url": "https://doi.org/10.1021/acsestwater.4c01227",
+    "online_year": 2025
+  },
+  {
+    "id": "paper-23",
+    "year": 2025,
+    "order": 20,
+    "title": "Temperature has an enhanced role in sediment N2O and N2 fluxes in wider rivers",
+    "authors": [
+      {
+        "name": "Sibo Zhang",
+        "label": "Zhang, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Junfeng Wang",
+        "label": "Wang, J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Ziye Liu",
+        "label": "Liu, Z.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xinghui Xia",
+        "label": "Xia, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xinxiao Wu",
+        "label": "Wu, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xiaokang Li",
+        "label": "Li, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Zhihao Xu",
+        "label": "Xu, Z.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Alessandra Marzadri",
+        "label": "Marzadri, A.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "William H. McDowell",
+        "label": "McDowell, W.H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yanpeng Cai",
+        "label": "Cai, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Zhifeng Yang",
+        "label": "Yang, Z.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Water Research",
+    "volume": "273",
+    "issue": "",
+    "locator": "123095",
+    "doi": "10.1016/j.watres.2025.123095",
+    "url": "https://doi.org/10.1016/j.watres.2025.123095"
+  },
+  {
+    "id": "paper-06",
+    "year": 2025,
+    "order": 21,
+    "title": "A new 1,10-phenanthroline method for oxalate-extractable iron measurement",
+    "authors": [
+      {
+        "name": "Yan Zhang",
+        "label": "Zhang, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      }
+    ],
+    "journal": "Applied Geochemistry",
+    "volume": "183",
+    "issue": "",
+    "locator": "106354",
+    "doi": "10.1016/j.apgeochem.2025.106354",
+    "url": "https://doi.org/10.1016/j.apgeochem.2025.106354"
+  },
+  {
+    "id": "paper-08",
+    "year": 2025,
+    "order": 22,
+    "title": "The hyporheic exchange remarkably influences methane dynamics and effluxes in rivers",
+    "authors": [
+      {
+        "name": "Chao Gu",
+        "label": "Gu, C.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Mengqian Lu",
+        "label": "Lu, M.",
+        "is_pi": false,
+        "corresponding": true
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      }
+    ],
+    "journal": "Journal of Hydrology",
+    "volume": "648",
+    "issue": "",
+    "locator": "132400",
+    "doi": "10.1016/j.jhydrol.2024.132400",
+    "url": "https://doi.org/10.1016/j.jhydrol.2024.132400",
+    "online_year": 2024
+  },
+  {
+    "id": "paper-24",
+    "year": 2024,
+    "order": 23,
+    "title": "Occurrence of CO2 and CH4 and the behavior of inorganic carbon in the groundwater of the Pearl River Delta",
+    "authors": [
+      {
+        "name": "Shengchao Yu",
+        "label": "Yu, S.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jiu Jimmy Jiao",
+        "label": "Jiao, J.J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Manhua Luo",
+        "label": "Luo, M.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Hailong Li",
+        "label": "Li, H.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Science of The Total Environment",
+    "volume": "956",
+    "issue": "",
+    "locator": "177141",
+    "doi": "10.1016/j.scitotenv.2024.177141",
+    "url": "https://doi.org/10.1016/j.scitotenv.2024.177141"
+  },
+  {
+    "id": "paper-25",
+    "year": 2024,
+    "order": 24,
+    "title": "Disentangling external loadings, hydrodynamics and biogeochemical controls on the fate of nitrate in a coastal embayment",
+    "authors": [
+      {
+        "name": "Wenzhao Liang",
+        "label": "Liang, W.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xin Luo",
+        "label": "Luo, X.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Jiu Jimmy Jiao",
+        "label": "Jiao, J.J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Meiqing Lu",
+        "label": "Lu, M.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Zhenwei Yan",
+        "label": "Yan, Z.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Xingxing Kuang",
+        "label": "Kuang, X.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Journal of Hazardous Materials",
+    "volume": "478",
+    "issue": "",
+    "locator": "135465",
+    "doi": "10.1016/j.jhazmat.2024.135465",
+    "url": "https://doi.org/10.1016/j.jhazmat.2024.135465"
+  },
+  {
+    "id": "paper-09",
+    "year": 2024,
+    "order": 25,
+    "title": "Influences of carbonate weathering and hyporheic exchange on carbon fluxes in Pearl River Basin, China",
+    "authors": [
+      {
+        "name": "Chao Gu",
+        "label": "Gu, C.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      },
+      {
+        "name": "Hongkai Qi",
+        "label": "Qi, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Mengqian Lu",
+        "label": "Lu, M.",
+        "is_pi": false,
+        "corresponding": true
+      }
+    ],
+    "journal": "Water Research",
+    "volume": "261",
+    "issue": "",
+    "locator": "122014",
+    "doi": "10.1016/j.watres.2024.122014",
+    "url": "https://doi.org/10.1016/j.watres.2024.122014"
+  },
+  {
+    "id": "paper-26",
+    "year": 2023,
+    "order": 26,
+    "title": "Editorial: Nutrient biogeochemistry in the land-sea continuum",
+    "authors": [
+      {
+        "name": "Jiapeng Wu",
+        "label": "Wu, J.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Kai Xiao",
+        "label": "Xiao, K.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": false
+      },
+      {
+        "name": "Carlos Duque",
+        "label": "Duque, C.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Qianqian Wang",
+        "label": "Wang, Q.",
+        "is_pi": false,
+        "corresponding": false
+      }
+    ],
+    "journal": "Frontiers in Marine Science",
+    "volume": "10",
+    "issue": "",
+    "locator": "1286709",
+    "doi": "10.3389/fmars.2023.1286709",
+    "url": "https://doi.org/10.3389/fmars.2023.1286709",
+    "publication_note": "Editorial",
+    "online_year": 2023
+  },
+  {
+    "id": "paper-10",
+    "year": 2023,
+    "order": 27,
+    "title": "Submarine Groundwater Discharge Strengthens Acidification in the Coastal Semi-Closed Bays",
+    "authors": [
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      },
+      {
+        "name": "Yurong Song",
+        "label": "Song, Y.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Jiu Jimmy Jiao",
+        "label": "Jiao, J.J.",
+        "is_pi": false,
+        "corresponding": true
+      }
+    ],
+    "journal": "Geophysical Research Letters",
+    "volume": "50",
+    "issue": "17",
+    "locator": "e2023GL103788",
+    "doi": "10.1029/2023GL103788",
+    "url": "https://doi.org/10.1029/2023GL103788",
+    "online_year": 2023
+  },
+  {
+    "id": "paper-11",
+    "year": 2023,
+    "order": 28,
+    "title": "Nitrogen removal through denitrification in China's aquatic system",
+    "authors": [
+      {
+        "name": "Hongkai Qi",
+        "label": "Qi, H.",
+        "is_pi": false,
+        "corresponding": false
+      },
+      {
+        "name": "Yi Liu",
+        "label": "Liu, Y.",
+        "is_pi": true,
+        "corresponding": true
+      }
+    ],
+    "journal": "Science of The Total Environment",
+    "volume": "891",
+    "issue": "",
+    "locator": "164317",
+    "doi": "10.1016/j.scitotenv.2023.164317",
+    "url": "https://doi.org/10.1016/j.scitotenv.2023.164317"
+  }
+]
